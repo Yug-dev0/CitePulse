@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "citepulse"
+version = "0.2.0"
+description = "CitePulse — Multi-PDF Generative AI RAG Application"
+authors = ["Yug Patel <yug.dev04@gmail.com>"]
+readme = "README.md"
+packages = [
+    { include = "app" },
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.13"
+uvicorn = "^0.23.2"
+langserve = {extras = ["server"], version = ">=0.0.30"}
+pydantic = "^2.5.2"
+tqdm = "^4.67.1"
+unstructured = {extras = ["all-docs"], version = "^0.16.10"}
+langchain-experimental = "^0.3.3"
+python-dotenv = "^1.0.1"
+langchain-openai = "^0.2.11"
+langchain-community = "^0.3.10"
+tiktoken = "^0.8.0"
+psycopg = "^3.2.3"
+pgvector = "^0.3.6"
+httpx = "0.23.3"
+
+
+[tool.poetry.group.dev.dependencies]
+langchain-cli = ">=0.0.15"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
