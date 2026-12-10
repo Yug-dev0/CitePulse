@@ -15,7 +15,7 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/pgvector/pgvector)
 [![License: MIT](https://img.shields.io/badge/License-MIT-FF2E8B?style=for-the-badge)](LICENSE)
 
-[Overview](#-overview) · [Features](#-key-features) · [Architecture](#%EF%B8%8F-architecture) · [UI Preview](#-ui--demo) · [Quick Start](#-getting-started) · [API Reference](#-api-reference) · [Author](#-author)
+[Overview](#-overview) · [Features](#-key-features) · [UI Showcase](#%EF%B8%8F-ui-showcase) · [Architecture](#%EF%B8%8F-architecture) · [Quick Start](#-getting-started) · [API Reference](#-api-reference) · [Author](#-author)
 
 </div>
 
@@ -38,15 +38,15 @@
 
 ---
 
-## 🖼️ UI & Demo
+## 🖼️ UI Showcase
 
-### Application Preview
+### 1. Landing Page & Interactive Demo Console
 
-![CitePulse Application Preview](rag.png)
+<img src="assets/citepulse-landing.png" alt="CitePulse Landing Page & Interactive Console" width="100%" />
 
-### Video Walkthrough
+### 2. Multi-PDF Search Space & Live Citation Inspector
 
-A full video walkthrough is included in the repository: **[`demovideo.mp4`](demovideo.mp4)**.
+<img src="assets/citepulse-workspace.png" alt="CitePulse Search Space & Live Citation Inspector" width="100%" />
 
 ---
 
@@ -114,9 +114,9 @@ CitePulse/
 ├── LICENSE                                  # MIT License (Yug Patel)
 ├── README.md                                # Project documentation
 ├── assets/
-│   └── citepulse-banner.svg                 # CitePulse README banner
-├── rag.png                                  # Application preview image
-├── demovideo.mp4                            # Demo recording
+│   ├── citepulse-banner.svg                 # CitePulse README banner
+│   ├── citepulse-landing.png                # Landing page & interactive demo console screenshot
+│   └── citepulse-workspace.png              # Search Space & Live Citation Inspector screenshot
 └── rag-app/
     ├── Dockerfile                           # Container image for FastAPI/LangServe backend
     ├── pyproject.toml                       # Poetry metadata & Python dependencies
